@@ -31,6 +31,7 @@ Flat catalog of the current wiki contents. This is the fastest content map for b
 - [`Wiki Log`](./log.md) — Append-only record of structural wiki changes, maintenance passes, and review artifacts.
 
 ## Verified maintenance
+- [`2026-12-20 stack updates`](./maintenance-2026-12-20-stack-update.md)
 - [`2026-10-27 maintenance`](./maintenance-2026-10-27.md)
 - [`2026-10-31 container audit and remediation`](./maintenance-2026-10-31-container-audit.md)
 - [`2026-10-31 Plex host networking and direct media access`](./maintenance-2026-10-31.md)

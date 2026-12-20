@@ -20,6 +20,9 @@ last_lint: 2026-11-21
 Append-only record of structural wiki changes, maintenance passes, and review
 artifacts.
 
+## [2026-12-20] maintenance | sequential stack updates
+- Updated 12 services and held four behind recovery or migration safety gates. See [the dated maintenance record](./maintenance-2026-12-20-stack-update.md) for verified versions, checks and follow-up.
+
 ## [2026-10-31] maintenance | full container audit and remediation
 - Recorded the 2026-10-31 audit and updated active service pages to current deployed state: CloudNode Traefik 3.7.17 hardening, CrowdSec AppSec listener, Homarr 2.10.1 migration rollback requirement, and current security/UI pins; HomeNode image pins, qBittorrent WAN peer ports, Newt environment credentials, Traefik hardening, and service settings.
 - Added internal-only CrowdSec AppSec and Traefik ping endpoints to the port matrix and linked the audit from the index. The audit also documents the Profilarr fork/security fix, qBittorrent settings already in place, and the Newt stale Compose credential discovery.

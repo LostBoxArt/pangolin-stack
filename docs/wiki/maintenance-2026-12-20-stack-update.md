@@ -33,7 +33,7 @@ The operator updated individual services sequentially and checked their running 
 - Homarr remains at 2.16.0: the 2.17 migration requires quiescing board and API writers and reloading old browser tabs to avoid lost settings.
 - Gerbil 1.6.0 and Newt 1.22.1 remain unchanged: an independent tunnel recovery path was not demonstrated. Check compatibility and restore access before proceeding.
 - Plex remains at the ls337 image: a quiescent verified backup and independent healer/recovery safeguards were not established.
-- NASUS node-exporter was unreachable while independent ping and NFS probes were reachable. RAID health was **unknown**, not established degraded or healthy. The most recent NAS off-site backup attempt had failed; verify recovery before relying on it.
+- NASUS node-exporter was unreachable while independent ping and NFS probes were reachable. A subsequent direct read of all five RAID arrays showed `degraded=0` and `clean`; one single-member RAID1 array has no redundancy despite being clean. The most recent NAS off-site backup attempt had failed; verify recovery before relying on it.
 - A qBittorrent proxy monitoring alert remained firing; check the proxy directly and confirm telemetry freshness before treating it as a live outage.
 
 Rollbacks must use matching pre-upgrade data snapshots and image versions. Preserve private backups, credentials and encryption keys outside the public repository. Live Compose edits are separate from this documentation-only record and must be reconciled with the actual deployment source before a later redeploy.

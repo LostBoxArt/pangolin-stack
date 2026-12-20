@@ -20,6 +20,9 @@ last_lint: 2026-11-21
 Append-only record of structural wiki changes, maintenance passes, and review
 artifacts.
 
+## [2026-12-20] maintenance | remaining stack updates
+- Completed the four initially held updates after isolated migration and local recovery tests. See [the dated maintenance record](./maintenance-2026-12-20-stack-update.md) for verification limits.
+
 ## [2026-12-20] maintenance | sequential stack updates
 - Updated 12 services and held four behind recovery or migration safety gates. See [the dated maintenance record](./maintenance-2026-12-20-stack-update.md) for verified versions, checks and follow-up.
 

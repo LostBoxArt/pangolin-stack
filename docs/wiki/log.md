@@ -20,6 +20,9 @@ last_lint: 2026-11-21
 Append-only record of structural wiki changes, maintenance passes, and review
 artifacts.
 
+## [2026-12-22] maintenance | follow-up stack updates
+- Updated six services and verified that SearXNG was already current. See [the dated maintenance record](./maintenance-2026-12-22-stack-update.md) for recovery checks and verification limits.
+
 ## [2026-12-20] maintenance | remaining stack updates
 - Completed the four initially held updates after isolated migration and local recovery tests. See [the dated maintenance record](./maintenance-2026-12-20-stack-update.md) for verification limits.
 
